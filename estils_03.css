@@ -1,0 +1,125 @@
+#header {
+    display: flex;
+    align-content: center;
+}
+
+#logo-img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    overflow: hidden;
+}
+
+#nav {
+    margin-top: 5px;
+    background-color: rgb(42, 42, 64);
+    padding: 0.5px 0.5px;
+    border-style: dotted;
+    border-width: 0.5px;
+    border-color: red;
+    color: white;
+}
+
+a {
+    color: white;
+}
+
+.h1-sec1 {
+    margin-top: 5px;
+    background-color: yellow;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-style: dashed;
+    border-width: 3px;
+    border-color: green;
+    font-size: 16px;
+    padding: 8px 8px;
+}
+
+#texto-sec1 {
+    margin-top: 5px;
+    text-align: left;
+    color: rgb(20, 20, 164);
+    background-color: white;
+    border-color: black;
+    border-style: dotted;
+    border-width: 5px;
+    padding-left: 20px;
+    line-height: 5px;
+}
+
+.autor {
+    margin-top: 10px;
+    text-align: center;
+    color: aliceblue;
+    padding: 0.2px 0.2px;
+    background-color: black;
+    border-style: dotted;
+    border-width: 5px;
+    font-size: 15px;
+}
+
+.h1-sec2 {
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-style: solid;
+    border-color: rgb(131, 40, 181);
+    font-size: 16px;
+    padding: 8px 8px;
+    color: red;
+}
+
+#texto-sec2 {
+    margin-top: 25px;
+    text-align: right;
+    color: #000000;
+    font-style: oblique;
+    line-height: 5px;
+}
+
+.contenido {
+    text-align: center;
+}
+
+#elemento {
+    display: inline-block;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+.tr1 {
+    background-color: aquamarine;
+    border-collapse: collapse;
+}
+
+.tr2 {
+    background-color: lightblue;
+    border-collapse: collapse;
+}
+
+.tr3 {
+    background-color: orange;
+    border-collapse: collapse;
+}
+
+td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    text-align: left;
+    padding: 8px;
+}
+
+.footer {
+    margin-top: 25px;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-style: dotted;
+    border-color: green;
+    font-size: 16px;
+    padding: 0.5px 0.5px;
+    color: rgb(255, 0, 183);
+    border-width: 5px;
+    font-weight: bolder;
+}

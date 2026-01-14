@@ -1,0 +1,169 @@
+#header {
+    display: flex;
+    align-content: left;
+}
+
+#img-header {
+    width: 80%;
+    height: 300px;
+    object-fit: cover;
+    overflow: hidden;
+}
+
+a {
+    color: red;
+}
+
+#redes-header {
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    padding: 10px;
+    border-style: dashed;
+    border-color: gray
+}
+
+.links-header {
+    margin-top: 5px;
+    background-color: black;
+    border-style: dotted;
+    border-color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+h1 {
+    margin-top: 20px;
+    text-align: center;
+    background-color: rgb(186, 186, 186);
+    border-style: dotted;
+    border-width: 5px;
+    border-color: blue;
+    padding: 5px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: normal;
+}
+
+.text-link-sec1 {
+    border-style: dotted;
+    border-color: black;
+    padding: 10px;
+    width: 35%;
+}
+
+#img-sec1 {
+    margin-top: -60px;
+    width: 60%;
+    height: 300px;
+    position: absolute;
+    right: 0;
+    object-fit: cover;
+    overflow: hidden;
+    padding-right: 10px;
+}
+
+.contenido-sec1 {
+    margin-top: 275px;
+    text-align: right;
+    background-color: rgb(31, 31, 31);
+    border-style: dotted;
+    border-color: red;
+    border-width: 5px;
+    padding-right: 10px;
+    line-height: 5px;
+    color: white;
+}
+
+#img-sec2 {
+    width: 60%;
+    height: 300px;
+    object-fit: cover;
+    overflow: hidden;
+}
+
+.contenido-sec2 {
+    margin-top: -305px;
+    margin-left: 920px;
+    text-align: left;
+    padding-left: 15px;
+    background-color: rgb(31, 31, 31);
+    border-style: dotted;
+    border-color: red;
+    border-width: 5px;
+    line-height: auto;
+    color: white;
+}
+
+.link-sec2 {
+    border-style: dotted;
+    border-color: black;
+    margin-top: 220px;
+    margin-bottom: 0px;
+    padding: 10px;
+    text-align: center;
+}
+
+#espacio-contenido {
+    margin-top: 50px;
+}
+
+.contenido-tabla {
+    text-align: left;
+}
+
+#elementos-tabla {
+    display: inline-block;
+    width: auto;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+.col1 {
+    background-color: rgb(194, 194, 194);
+    border: 1px solid black;
+    width: 140px;
+    padding-left: 5px;
+    padding-bottom: 5px;
+    padding-top: 5px;
+}
+
+.col2 {
+    background-color: rgb(150, 150, 150);
+    border: 1px solid black;
+    width: 140px;
+    padding-left: 5px;
+    padding-bottom: 5px;
+    padding-top: 5px;
+}
+
+.col3 {
+    background-color: rgb(129, 129, 129);
+    border: 1px solid black;
+    width: 140px;
+    padding-left: 5px;
+    padding-bottom: 5px;
+    padding-top: 5px;
+}
+
+.contenido-sec3 {
+    margin-top: -90px;
+    margin-left: 455px;
+    text-align: left;
+    padding-left: 15px;
+    border-style: dotted;
+    border-color: black;
+    border-width: 5px;
+    line-height: 5px;
+}
+
+.footer {
+    margin-top: 30px;
+    text-align: center;
+    border-style: dotted;
+    border-color: blue;
+    padding: 0.5px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: normal;
+}
